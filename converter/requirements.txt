@@ -1,9 +1,9 @@
-fastapi==0.141.1
-starlette==1.6.0
+fastapi==0.165.0
+starlette==1.10.0
 idna>=3.19
-uvicorn[standard]==0.52.4
-httpx==0.28.1
-opendataloader-pdf==2.5.7
+uvicorn[standard]==0.54.0
+httpx==0.29.0
+opendataloader-pdf==2.5.24
 # Pinned to override vulnerable transitive resolutions.
-anyio==4.14.2
+anyio==4.16.0
 certifi>=2026.10.19
